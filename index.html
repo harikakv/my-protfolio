@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Harika | developer Portfolio</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" href="favicon.ico" />
+</head>
+
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Portfolio</div>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+ <!-- Hero Section -->
+<section class="hero-section" id="home">
+  <div class="hero-content">
+    <h1>Hi, I'm Harika </h1>
+    <p>Frontend Developer | Full Stack Developer | DevOps with AWS</p>
+    <div class="hero-icons">
+      <a href="https://github.com/harikakv" target="_blank" title="GitHub">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/k-v-harika-devi-3871ba252/" target="_blank" title="LinkedIn">
+        <i class="fab fa-linkedin"></i>
+      </a>
+      <a href="mailto:harikakv059@gmail.com" title="Email">
+        <i class="fas fa-envelope"></i>
+      </a>
+      <a href="resume.pdf" download class="resume-btn">Download Resume</a>
+
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="assets/HARIKA.png" alt="Girl Developer">
+  </div>
+</section>
+
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="assets/project1.jpg" alt="Project 1" />
+        <h3>GenAI Interview Assistant</h3>
+        <p>Built with React, Material UI,Node.js,Express and OpenAI API .</p>
+      </div>
+      <div class="project-card">
+        <img src="assets/project2.png" alt="Project 2" />
+        <h3>Study Pomodoro Tracker</h3>
+        <p>Frontend-focused productivity app.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Other Projects Section -->
+  <section class="other-projects" id="other-projects">
+    <h2 class="section-title">Other Projects</h2>
+    <div class="projects-grid small-grid">
+      <div class="project-card small">
+        <h3>Weather App</h3>
+        <p>React-based weather app using OpenWeather API. Shows real-time weather by location input.</p>
+      </div>
+      <div class="project-card small">
+        <h3>Modern Calculator</h3>
+        <p>Fully responsive calculator built with HTML, CSS & JavaScript supporting all basic operations.</p>
+      </div>
+      <div class="project-card small">
+        <h3>Tic Tac Toe</h3>
+        <p>Fully responsive game built with HTML, CSS & JavaScript.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-container">
+      <div class="skill-box" title="HyperText Markup Language">HTML</div>
+      <div class="skill-box" title="Cascading Style Sheets">CSS</div>
+      <div class="skill-box" title="JavaScript (ES6+)">JavaScript</div>
+      <div class="skill-box" title="React.js library">React</div>
+      <div class="skill-box" title="Python programming">Python</div>
+      <div class="skill-box" title="Django backend framework">Django</div>
+      <div class="skill-box" title="AWS cloud services">AWS</div>
+      <div class="skill-box" title="DevOps tools like Docker">DevOps</div>
+      <div class="skill-box" title="Prompt Engineering & LLMs">Gen AI</div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <form id="contact-form" action="https://formspree.io/f/your_form_id" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+      <p id="form-status"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p> Built with 💖</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
